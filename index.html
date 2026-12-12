@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JEEForge — JEE Prep Planner, Topic Coverage & Practice Tracker</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Shared View Banner (shown only when viewing #share=...) -->
+  <div id="shared-banner" class="shared-banner hidden">
+    <div class="shared-banner-inner">
+      <div class="shared-banner-info">
+        <span class="badge badge-accent">SHARED SNAPSHOT</span>
+        <span id="shared-banner-text">Viewing friend's JEE prep progress</span>
+      </div>
+      <div class="shared-banner-actions">
+        <button id="btn-compare-shared" class="btn btn-sm btn-primary">Compare with My Progress</button>
+        <button id="btn-clone-shared" class="btn btn-sm btn-secondary">Clone Study Plan</button>
+        <button id="btn-exit-shared" class="btn btn-sm btn-ghost">Back to My Tracker</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">JF</div>
+        <div>
+          <div class="brand-title">JEEForge</div>
+          <div class="brand-sub" id="header-profile-line">JEE Main + Advanced • Loading...</div>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" role="tablist" aria-label="Primary Navigation">
+        <button class="nav-tab active" data-tab="overview" role="tab" aria-selected="true">Overview</button>
+        <button class="nav-tab" data-tab="syllabus" role="tab" aria-selected="false">Syllabus &amp; Practice</button>
+        <button class="nav-tab" data-tab="planner" role="tab" aria-selected="false">Study Planner</button>
+        <button class="nav-tab" data-tab="share" role="tab" aria-selected="false">Share &amp; Friends</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button id="btn-quick-log" class="btn btn-primary btn-sm">+ Log Practice</button>
+        <button id="btn-quick-share" class="btn btn-secondary btn-sm">Share Link</button>
+        <button id="btn-open-settings" class="btn btn-ghost btn-sm" title="Profile &amp; Target Settings">Settings</button>
+        <button id="btn-theme-toggle" class="btn btn-ghost btn-icon" title="Toggle Dark/Light Theme" aria-label="Toggle Theme">◐</button>
+      </div>
+    </header>
+
+    <!-- Main Dynamic Content -->
+    <main id="main-content" class="main-content"></main>
+  </div>
+
+  <!-- Modal Container -->
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div id="modal-card" class="modal-card"></div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
